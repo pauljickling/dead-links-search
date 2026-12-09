@@ -5,7 +5,7 @@
   "main": "status.sh",
   "dependencies": {
     "puppeteer": "^24.37.5",
-    "ws": ">=8.21.0"
+    "ws": ">=8.23.1"
   },
   "devDependencies": {
     "minimist": ">=1.2.6"
